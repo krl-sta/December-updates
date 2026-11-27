@@ -6,33 +6,34 @@
     <description>December release feed</description>
     <language>en</language>
     <item>
-      <title>December 1.0 (114)</title>
-      <pubDate>Fri, 13 Nov 2026 19:20:35 +0000</pubDate>
-      <sparkle:version>114</sparkle:version>
+      <title>December 1.0 (117)</title>
+      <pubDate>Fri, 27 Nov 2026 19:13:58 +0000</pubDate>
+      <sparkle:version>117</sparkle:version>
       <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
       <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
       <description sparkle:format="markdown"><![CDATA[
-## What's new
+# What's new
 
-- **A newer terminal engine.** The embedded terminal runs on Ghostty 1.4.0:
-  better scrollback and memory use, more reliable redraws, and a long list of
-  fixes for full-screen programs, tmux and Kitty graphics.
-- **Links open only where they should.** A link printed by a program can no
-  longer launch a local file or a custom URL handler through December. Web and
-  mail links open in the usual apps; file links are revealed in the file pane
-  instead, and other schemes are ignored.
-- **Drops are safer.** File drops still paste shell-quoted paths without
-  pressing Enter, but now go through the terminal's protected paste. Text and
-  image drops use the same path, and December records the drop as input so
-  prompt-safety stays correct.
-- **The download carries its own ticket.** The app inside the disk image is
-  now notarized and stapled separately, so macOS can verify it offline after
-  an update or if you move it out of the image.
+- **Big drops into archives are now fast.** Importing a folder or many files
+  into a zip or tar archive rewrites the archive once for the batch instead of
+  once per file; 7z stays read-only.
+- **Actions match the archive format.** December enables rename, delete and
+  new-folder only where the open archive can actually be written, instead of
+  offering edits that would fail.
+- **Exact names are easy to find.** A deeply nested file whose name exactly
+  matches the search is no longer pushed aside by a pile of shallow partial
+  matches.
+- **Large transfers stay responsive.** Calculating the size of a big selection
+  no longer starts a task for every file, so the app stays responsive while it
+  adds up the work.
+- **The terminal scrolls more smoothly.** The embedded terminal has a newer
+  Ghostty engine with smoother trackpad scrolling and more reliable link
+  handling.
 ]]></description>
-      <enclosure url="https://github.com/krl-sta/December-updates/releases/download/1.0.114/December-1.0-114-arm64.dmg"
-                 sparkle:edSignature="SQhCuJcWp91ZCd3oxm4xeeLtwSlI0wM6qI4+4FUN5IEgRUl4T2+K3Ir7YnmPtMSm3AGxVqhTa6llnLX7RXqaDw=="
-                 length="25873925"
+      <enclosure url="https://github.com/krl-sta/December-updates/releases/download/1.0.117/December-1.0-117-arm64.dmg"
+                 sparkle:edSignature="Yl0V16bA2BxdeHq8msPK9zRiANfDoeGdBoF/6KApaVMkKpq5bgIPYh5+y6EMq+F/NlDC+jEV3jMnDpwK36qbAw=="
+                 length="25930549"
                  type="application/octet-stream" />
     </item>
   </channel>
