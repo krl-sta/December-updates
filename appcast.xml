@@ -6,34 +6,37 @@
     <description>December release feed</description>
     <language>en</language>
     <item>
-      <title>December 1.0 (117)</title>
-      <pubDate>Fri, 27 Nov 2026 19:13:58 +0000</pubDate>
-      <sparkle:version>117</sparkle:version>
+      <title>December 1.0 (121)</title>
+      <pubDate>Thu, 10 Dec 2026 18:34:25 +0000</pubDate>
+      <sparkle:version>121</sparkle:version>
       <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
       <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
       <description sparkle:format="markdown"><![CDATA[
 # What's new
 
-- **Big drops into archives are now fast.** Importing a folder or many files
-  into a zip or tar archive rewrites the archive once for the batch instead of
-  once per file; 7z stays read-only.
-- **Actions match the archive format.** December enables rename, delete and
-  new-folder only where the open archive can actually be written, instead of
-  offering edits that would fail.
-- **Exact names are easy to find.** A deeply nested file whose name exactly
-  matches the search is no longer pushed aside by a pile of shallow partial
-  matches.
-- **Large transfers stay responsive.** Calculating the size of a big selection
-  no longer starts a task for every file, so the app stays responsive while it
-  adds up the work.
-- **The terminal scrolls more smoothly.** The embedded terminal has a newer
-  Ghostty engine with smoother trackpad scrolling and more reliable link
-  handling.
+- **One navigation row per pane.** The separate row of location chips is gone:
+  saved locations now live in a menu at the end of the breadcrumb, and a thin
+  focus rail shows which pane is active.
+- **The inline terminal has its own header.** Folder title, hide button and an
+  actions menu (Find, Clear, Restart, Sync to Pane Directory) sit in a compact
+  bar above the terminal instead of hiding in the status bar.
+- **Archives take a whole transfer at once.** Files and folders dropped into a
+  zip or tar are validated together and committed with one rewrite, so a
+  rejected file no longer leaves empty folders behind.
+- **Big folders stay responsive.** Folder sizes are counted off the main
+  thread, and a large selection no longer queues one sizing task per file.
+- **Colours follow the appearance everywhere.** Terminal text, Markdown and
+  quick previews, file names, tabs and terminal chrome resolve their colours
+  when they draw, so switching light/dark repaints them instead of leaving the
+  old ones behind.
+- **The terminal engine is newer.** Ghostty e92100b9 keeps prompt marks and
+  wrapped rows correct across scrolling, matches links more cleanly when a path
+  ends with punctuation, and draws colour emoji properly.
 ]]></description>
-      <enclosure url="https://github.com/krl-sta/December-updates/releases/download/1.0.117/December-1.0-117-arm64.dmg"
-                 sparkle:edSignature="Yl0V16bA2BxdeHq8msPK9zRiANfDoeGdBoF/6KApaVMkKpq5bgIPYh5+y6EMq+F/NlDC+jEV3jMnDpwK36qbAw=="
-                 length="25930549"
+      <enclosure url="https://github.com/krl-sta/December-updates/releases/download/1.0.121/December-1.0-121-arm64.dmg"
+                 sparkle:edSignature="b+el7ZfmMGap3wpPNTBqB+sUhBFXAdLAdL8YqiSgQWirhBWvn3f+Vr/kT8USGjQG1I+FyMbckPzb6GSYUMHfCw=="
+                 length="25970818"
                  type="application/octet-stream" />
     </item>
   </channel>
